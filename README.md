@@ -111,48 +111,42 @@ Individual events and webhooks the provider emits.
 
 - [/webhook](https://apis.io/channels/basecamp/webhook/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/basecamp/](https://apis.io/graphqls/basecamp/basecamp-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Basecamp Agentic Access](https://apis.io/agentic-access/basecamp/basecamp-agentic-access/)
 
-#### JSON Schema (48)
+#### JSON Schema (91)
 
 The data models the API reads and writes.
 
+- [Campfire](https://apis.io/schemas/basecamp/basecamp-campfire/)
+- [CampfireLine](https://apis.io/schemas/basecamp/basecamp-campfire-line/)
+- [CampfireLineCreateRequest](https://apis.io/schemas/basecamp/basecamp-campfire-line-create-request/)
+- [CardMoveRequest](https://apis.io/schemas/basecamp/basecamp-card-move-request/)
+- [CardTable](https://apis.io/schemas/basecamp/basecamp-card-table/)
+- [Comment](https://apis.io/schemas/basecamp/basecamp-comment/)
+- [CommentCreateRequest](https://apis.io/schemas/basecamp/basecamp-comment-create-request/)
+- [Document](https://apis.io/schemas/basecamp/basecamp-document/)
+- [DocumentCreateRequest](https://apis.io/schemas/basecamp/basecamp-document-create-request/)
+- [Identity](https://apis.io/schemas/basecamp/basecamp-identity/)
+- [Message](https://apis.io/schemas/basecamp/basecamp-message/)
+- [MessageCreateRequest](https://apis.io/schemas/basecamp/basecamp-message-create-request/)
+- [MessageUpdateRequest](https://apis.io/schemas/basecamp/basecamp-message-update-request/)
+- [Person](https://apis.io/schemas/basecamp/basecamp-person/)
+- [PositionRequest](https://apis.io/schemas/basecamp/basecamp-position-request/)
+- [ProfileUpdateRequest](https://apis.io/schemas/basecamp/basecamp-profile-update-request/)
 - [Basecamp Project](https://apis.io/schemas/basecamp/basecamp-project/)
-- [Basecamp Webhook Payload](https://apis.io/schemas/basecamp/basecamp-webhook-payload/)
-- [BucketRef](https://apis.io/schemas/basecamp/bucketref/)
-- [Campfire](https://apis.io/schemas/basecamp/campfire/)
-- [CampfireLine](https://apis.io/schemas/basecamp/campfireline/)
-- [CampfireLineCreateRequest](https://apis.io/schemas/basecamp/campfirelinecreaterequest/)
-- [CardColumn](https://apis.io/schemas/basecamp/cardcolumn/)
-- [CardMoveRequest](https://apis.io/schemas/basecamp/cardmoverequest/)
-- [CardTable](https://apis.io/schemas/basecamp/cardtable/)
-- [Comment](https://apis.io/schemas/basecamp/comment/)
-- [CommentCreateRequest](https://apis.io/schemas/basecamp/commentcreaterequest/)
-- [DockItem](https://apis.io/schemas/basecamp/dockitem/)
-- [Document](https://apis.io/schemas/basecamp/document/)
-- [DocumentCreateRequest](https://apis.io/schemas/basecamp/documentcreaterequest/)
-- [Error](https://apis.io/schemas/basecamp/error/)
-- [Message](https://apis.io/schemas/basecamp/message/)
-- [MessageCreateRequest](https://apis.io/schemas/basecamp/messagecreaterequest/)
-- [MessageUpdateRequest](https://apis.io/schemas/basecamp/messageupdaterequest/)
-- [Person](https://apis.io/schemas/basecamp/person/)
-- [PersonRef](https://apis.io/schemas/basecamp/personref/)
-- [PositionRequest](https://apis.io/schemas/basecamp/positionrequest/)
-- [ProfileUpdateRequest](https://apis.io/schemas/basecamp/profileupdaterequest/)
-- [Project](https://apis.io/schemas/basecamp/project/)
-- [ProjectAccessRequest](https://apis.io/schemas/basecamp/projectaccessrequest/)
-- [ProjectConstruction](https://apis.io/schemas/basecamp/projectconstruction/)
-- …and 23 more published on APIs.io
+- [ProjectAccessRequest](https://apis.io/schemas/basecamp/basecamp-project-access-request/)
+- [ProjectConstruction](https://apis.io/schemas/basecamp/basecamp-project-construction/)
+- [ProjectConstructionRequest](https://apis.io/schemas/basecamp/basecamp-project-construction-request/)
+- [ProjectCreateRequest](https://apis.io/schemas/basecamp/basecamp-project-create-request/)
+- [ProjectUpdateRequest](https://apis.io/schemas/basecamp/basecamp-project-update-request/)
+- [Recording](https://apis.io/schemas/basecamp/basecamp-recording/)
+- [RefreshTokenRequest](https://apis.io/schemas/basecamp/basecamp-refresh-token-request/)
+- [Schedule](https://apis.io/schemas/basecamp/basecamp-schedule/)
+- …and 66 more published on APIs.io
 
 #### JSON Structure (46)
 
@@ -254,27 +248,54 @@ Postman and Open Collection request collections.
 - [Basecamp Authorization Uploads API](https://apis.io/collections/basecamp/open-basecamp-uploads-api/)
 - [Basecamp Authorization Webhooks API](https://apis.io/collections/basecamp/open-basecamp-webhooks-api/)
 
-#### Governance rules (3)
+#### Overlays (19)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Basecamp Authorization Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-authorization-api-phrasing-overlay/)
+- [Basecamp Campfires Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-campfires-api-phrasing-overlay/)
+- [Basecamp Card Tables Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-card-tables-api-phrasing-overlay/)
+- [Basecamp Comments Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-comments-api-phrasing-overlay/)
+- [Basecamp Documents Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-documents-api-phrasing-overlay/)
+- [Basecamp Identity Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-identity-api-phrasing-overlay/)
+- [Basecamp Messages Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-messages-api-phrasing-overlay/)
+- [Basecamp People Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-people-api-phrasing-overlay/)
+- [Basecamp Projects Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-projects-api-phrasing-overlay/)
+- [Basecamp Recordings Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-recordings-api-phrasing-overlay/)
+- [Basecamp Schedule Entries Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-schedule-entries-api-phrasing-overlay/)
+- [Basecamp Schedules Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-schedules-api-phrasing-overlay/)
+- [Basecamp Subscriptions Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-subscriptions-api-phrasing-overlay/)
+- [Basecamp Templates Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-templates-api-phrasing-overlay/)
+- [Basecamp To Do Lists Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-to-do-lists-api-phrasing-overlay/)
+- [Basecamp To Dos Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-to-dos-api-phrasing-overlay/)
+- [Basecamp Token Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-token-api-phrasing-overlay/)
+- [Basecamp Uploads Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-uploads-api-phrasing-overlay/)
+- [Basecamp Webhooks Api Phrasing Overlay](https://apis.io/overlays/basecamp/basecamp-webhooks-api-phrasing-overlay/)
+
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Basecamp — asyncapi rules](https://apis.io/rules/basecamp/basecamp-asyncapi-spectral-rules/)
 - [Basecamp — jsonschema rules](https://apis.io/rules/basecamp/basecamp-jsonschema-spectral-rules/)
+- [Basecamp API Rules](https://apis.io/rules/basecamp/basecamp-rules/)
 - [Basecamp API Rules](https://apis.io/rules/basecamp/basecamp-spectral-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Basecamp Authentication](https://apis.io/security/basecamp/basecamp-authentication/)
 - [Basecamp Domain Security](https://apis.io/security/basecamp/basecamp-domain-security/)
+- [Basecamp Trust Center](https://apis.io/security/basecamp/basecamp-trust-center/)
 - [Basecamp Vulnerability Disclosure](https://apis.io/security/basecamp/basecamp-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Basecamp Plans Pricing](https://apis.io/plans/basecamp/basecamp-plans-pricing/)
+- [Basecamp Price Estimates](https://apis.io/plans/basecamp/basecamp-price-estimates/)
 
 #### Rate limits (1)
 
@@ -294,7 +315,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://basecamp.com/)
 - [Documentation](https://github.com/basecamp/bc3-api)
-- [Blog](https://basecamp.com/blog)
+- [Getting started](https://basecamp.com/projects/client-onboarding)
+- [Pricing](https://basecamp.com/pricing)
+- [Support](https://basecamp.com/support)
+- [Security](https://basecamp.com/security)
+- [Compliance](https://37signals.com/trust)
 - [Terms of service](https://basecamp.com/about/policies/terms)
 - [Privacy policy](https://basecamp.com/about/policies/privacy)
 
